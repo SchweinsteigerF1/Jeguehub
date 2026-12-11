@@ -130,6 +130,27 @@ body {
       padding: 15px 18px;
     }
   }
+
+  .buttons {
+    margin-top: 28px;
+    margin-bottom: 28px;
+    padding: 0 16px;
+
+    .btn {
+      width: 100%;
+      max-width: 260px;
+      font-size: 22px;
+      padding: 10px;
+      margin-top: 6px;
+      margin-bottom: 6px;
+
+      &:hover {
+        transform: scale(
+          1.06
+        ); // Zoom menor no celular para não estourar a tela
+      }
+    }
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

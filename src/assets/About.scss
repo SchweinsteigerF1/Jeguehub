@@ -158,3 +158,44 @@ $laranja-claro: #ff8c24;
     height: 190px;
   }
 }
+
+@media (max-width: 600px) {
+  .back-nav {
+    padding: 16px 16px 0;
+
+    .btn-voltar {
+      font-size: 0.95rem;
+      padding: 6px 14px;
+    }
+  }
+
+  .top #titulo {
+    letter-spacing: 1px;
+    margin-bottom: 16px;
+  }
+
+  .about-main {
+    padding: 10px 14px 40px;
+
+    .about-card {
+      padding: 24px 18px;
+      gap: 20px;
+    }
+
+    .photo-box #jazz-photo {
+      width: 185px;
+      height: 185px;
+    }
+
+    .bio-box {
+      h2 {
+        font-size: 1.35rem;
+      }
+
+      p {
+        font-size: 0.95rem;
+        line-height: 1.6;
+      }
+    }
+  }
+}

@@ -74,3 +74,22 @@ $laranja-claro: #ff8c24;
     }
   }
 }
+
+@media (max-width: 600px) {
+  .videos-main {
+    padding: 10px 14px 40px;
+
+    .videos-grid {
+      grid-template-columns: 1fr; // Garante 1 card inteiro por linha no celular
+      gap: 18px;
+    }
+
+    .video-card .video-info {
+      padding: 14px;
+
+      h3 {
+        font-size: 1rem;
+      }
+    }
+  }
+}
