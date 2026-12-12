@@ -57,7 +57,9 @@ export default function Stats() {
   const progressoPorcentagem = stats
     ? ((stats.inscritos % passoMeta) / passoMeta) * 100
     : 0;
-
+  useEffect(() => {
+    document.title = "JegueHub - Estatísticas";
+  }, []);
   return (
     <>
       <nav className="back-nav">
