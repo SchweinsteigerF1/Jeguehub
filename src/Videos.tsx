@@ -24,6 +24,9 @@ const params = new URLSearchParams({ rss_url: YOUTUBE_FEED });
 const RSS_URL = `${apiBase}${apiPath}?${params}`;
 
 export default function Videos() {
+  useEffect(() => {
+    document.title = "JegueHub - Vídeos";
+  }, []);
   const [videos, setVideos] = useState<VideoItem[]>([]);
   const [carregando, setCarregando] = useState(true);
 

@@ -1,8 +1,12 @@
 import { useState } from "react";
 import { Link } from "react-router-dom";
+import { useEffect } from "react";
 import "./assets/Contact.scss";
 
 export default function Contact() {
+  useEffect(() => {
+    document.title = "JegueHub - Contato";
+  }, []);
   const [copiado, setCopiado] = useState(false);
   const emailComercial = "comercial@agenciacurta.com";
 

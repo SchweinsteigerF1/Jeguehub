@@ -14,6 +14,10 @@ export default function About() {
   const [fotoAtual, setFotoAtual] = useState(Jazz1);
 
   useEffect(() => {
+    document.title = "JegueHub - Sobre";
+  }, []);
+
+  useEffect(() => {
     const intervalo = setInterval(() => {
       setFotoAtual((anterior) => {
         // 15% de chance de aparecer o jegue (desde que já não seja o jegue)
@@ -62,7 +66,6 @@ export default function About() {
 
           <div className="bio-box">
             <h2>Quem é o Jegue?</h2>
-            <p>(Ignorem a qualidade das Imagem :3 )</p>
             <p>
               Juliano, mais conhecido por toda a internet como{" "}
               <strong>Jazzghost</strong>, é um dos maiores criadores de conteúdo

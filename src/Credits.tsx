@@ -1,7 +1,11 @@
 import { Link } from "react-router-dom";
 import "./assets/Credits.scss";
+import { useEffect } from "react";
 
 export default function Credits() {
+  useEffect(() => {
+    document.title = "JegueHub - Creditos";
+  }, []);
   return (
     <>
       <nav className="back-nav">

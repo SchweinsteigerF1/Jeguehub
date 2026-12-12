@@ -36,7 +36,8 @@ export default function Home() {
         </div>
       </main>
       <footer>
-        <p></p>
+        <p>Schweinsteiger-F</p>
+        <p>Prototipo de site não oficial</p>
       </footer>
     </>
   );
