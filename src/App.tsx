@@ -4,6 +4,7 @@ import Videos from "./Videos";
 import About from "./About";
 import Contact from "./Contact";
 import Credits from "./Credits";
+import Stats from "./Stats";
 
 export default function App() {
   return (
@@ -13,6 +14,7 @@ export default function App() {
       <Route path="/videos" element={<Videos />} />
       <Route path="/contatos" element={<Contact />} />
       <Route path="/creditos" element={<Credits />} />
+      <Route path="/estatisticas" element={<Stats />} />
     </Routes>
   );
 }

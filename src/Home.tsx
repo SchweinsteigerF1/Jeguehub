@@ -27,6 +27,9 @@ export default function Home() {
           <Link to="/videos" className="btn">
             Vídeos
           </Link>
+          <Link to="/estatisticas" className="btn">
+            Estatisticas
+          </Link>
           <Link to="/contatos" className="btn">
             Contato
           </Link>
@@ -37,7 +40,7 @@ export default function Home() {
       </main>
       <footer>
         <p>Schweinsteiger-F</p>
-        <p>Prototipo de site não oficial</p>
+        <p>Prototipo não oficial do site</p>
       </footer>
     </>
   );
