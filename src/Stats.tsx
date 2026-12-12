@@ -16,7 +16,7 @@ export default function Stats() {
 
   useEffect(() => {
     const apiUrl = [
-      "https://nextcounts.com",
+      "https://mixerno.space",
       "api",
       "youtube-channel-counter",
       "user",
@@ -29,18 +29,26 @@ export default function Stats() {
         return res.json();
       })
       .then((data) => {
+        const subs = data.counts?.find(
+          (c: any) => c.value === "subscribers",
+        )?.count;
+        const views = data.counts?.find((c: any) => c.value === "views")?.count;
+        const videos = data.counts?.find(
+          (c: any) => c.value === "videos",
+        )?.count;
+
         setStats({
-          inscritos: Number(data.subCount) || 22600000,
-          visualizacoes: Number(data.viewCount) || 8500000000,
-          videos: Number(data.videoCount) || 4900,
-          aoVivo: true,
+          inscritos: Number(subs) || 25451798,
+          visualizacoes: Number(views) || 12164444268,
+          videos: Number(videos) || 6533,
+          aoVivo: Boolean(subs),
         });
       })
       .catch(() => {
         setStats({
-          inscritos: 22600000,
-          visualizacoes: 8500000000,
-          videos: 4900,
+          inscritos: 25451798,
+          visualizacoes: 12164444268,
+          videos: 6533,
           aoVivo: false,
         });
       });
