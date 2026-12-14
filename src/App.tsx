@@ -5,6 +5,7 @@ import About from "./About";
 import Contact from "./Contact";
 import Credits from "./Credits";
 import Stats from "./Stats";
+import NotFound from "./NotFound";
 
 export default function App() {
   return (
@@ -15,6 +16,8 @@ export default function App() {
       <Route path="/contatos" element={<Contact />} />
       <Route path="/creditos" element={<Credits />} />
       <Route path="/estatisticas" element={<Stats />} />
+
+      <Route path="*" element={<NotFound />} />
     </Routes>
   );
 }
