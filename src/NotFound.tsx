@@ -1,7 +1,11 @@
 import { Link } from "react-router-dom";
 import "./assets/NotFound.scss";
+import { useEffect } from "react";
 
 export default function NotFound() {
+  useEffect(() => {
+    document.title = "JegueHub - Página desaparecida";
+  }, []);
   return (
     <main className="not-found">
       <header className="not-found__header">
