@@ -17,7 +17,7 @@ Até lá, continuo trabalhando no projeto e aprimorando a experiência para a co
 
 ## Autor
 
-Desenvolvido por **SchweinsteigerF1**.
+Desenvolvido por **SchweinsteigerF**.
 
 ## Aviso
 
