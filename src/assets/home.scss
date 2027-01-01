@@ -10,18 +10,10 @@ $laranja-claro: #ff8c24;
 body {
   margin: 0;
   min-height: 100vh;
-  background:
-    radial-gradient(
-      ellipse at 50% 0%,
-      rgba($laranja-vibrante, 0.12),
-      transparent 55%
-    ),
-    $preto-carvão;
+  background: $preto-carvão;
   color: $branco-gelo;
   font-family:
-    system-ui,
-    -apple-system,
-    BlinkMacSystemFont,
+    "Trebuchet MS",
     "Segoe UI",
     sans-serif;
 }
@@ -30,28 +22,16 @@ body {
   display: flex;
   flex-direction: column;
   align-items: center;
-  padding: 48px 20px 36px;
+  padding: 44px 20px 34px;
   overflow: visible;
 
   h1 {
-    margin: 0 0 30px;
+    margin: 0 0 26px;
     color: $laranja-vibrante;
     font-size: clamp(2.5rem, 7vw, 4rem);
-    font-weight: 900;
-    letter-spacing: 3px;
+    font-weight: 800;
+    letter-spacing: 1px;
     text-align: center;
-    text-shadow: 0 0 24px rgba($laranja-vibrante, 0.25);
-    transition:
-      color 0.3s ease,
-      text-shadow 0.3s ease,
-      transform 0.3s ease;
-
-    &:hover {
-      color: $laranja-claro;
-      text-shadow: 0 0 32px rgba($laranja-vibrante, 0.45);
-      transform: scale(1.04);
-      cursor: pointer;
-    }
   }
 
   .jazz-div-top {
@@ -67,12 +47,6 @@ body {
       object-fit: cover;
       border-radius: 50%;
       border: 3px solid $laranja-vibrante;
-      box-shadow:
-        0 0 0 7px rgba($laranja-vibrante, 0.08),
-        0 0 35px rgba($laranja-vibrante, 0.2);
-      transition:
-        transform 0.35s ease,
-        box-shadow 0.35s ease;
     }
   }
 
@@ -83,32 +57,18 @@ body {
     width: fit-content;
     max-width: 100%;
     margin: 0 auto;
-    padding: 18px 28px;
-    background: linear-gradient(135deg, #242424, #1d1d1d);
-    border: 1px solid rgba($laranja-vibrante, 0.35);
-    border-radius: 14px;
-    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.25);
-    transition:
-      transform 0.3s ease,
-      border-color 0.3s ease,
-      box-shadow 0.3s ease;
-
-    &:hover {
-      transform: translateY(-4px) scale(1.03);
-      border-color: $laranja-vibrante;
-      box-shadow:
-        0 12px 32px rgba(0, 0, 0, 0.3),
-        0 0 22px rgba($laranja-vibrante, 0.1);
-    }
+    padding: 16px 24px;
+    background: #202020;
+    border-left: 3px solid $laranja-vibrante;
+    border-radius: 4px;
 
     h3 {
       margin: 0;
       color: $branco-gelo;
       font-size: clamp(1rem, 2.5vw, 1.2rem);
-      font-weight: 600;
+      font-weight: 500;
       line-height: 1.6;
       text-align: center;
-      cursor: pointer;
     }
   }
 }
@@ -143,12 +103,6 @@ body {
       padding: 10px;
       margin-top: 6px;
       margin-bottom: 6px;
-
-      &:hover {
-        transform: scale(
-          1.06
-        ); // Zoom menor no celular para não estourar a tela
-      }
     }
   }
 }
@@ -165,12 +119,23 @@ body {
 }
 
 hr {
-  width: 98%;
+  width: calc(100% - 40px);
   margin: 0 auto;
   border: none;
   height: 1px;
-  background-color: rgba($laranja-vibrante, 0.5);
+  background-color: rgba($branco-gelo, 0.16);
 }
+
+footer {
+  padding: 0 20px 24px;
+  color: rgba($branco-gelo, 0.6);
+  text-align: center;
+
+  p {
+    margin: 5px 0;
+  }
+}
+
 .buttons {
   display: flex;
   align-items: center;
@@ -180,20 +145,30 @@ hr {
   margin-bottom: 40px;
   .btn {
     color: $branco-gelo;
-    background-color: $preto-carvão;
-    border: solid 2px $laranja-vibrante;
-    padding: 5px;
-    font-size: 30px;
+    background-color: #202020;
+    border: 1px solid rgba($laranja-vibrante, 0.65);
+    padding: 10px 16px;
+    font-size: 1.35rem;
     margin-top: 10px;
     margin-bottom: 10px;
-    border-radius: 12px;
+    border-radius: 5px;
     text-decoration: none;
     width: 240px;
     text-align: center;
-    transform: scale(1);
-    transition: transform 0.5s ease-in-out;
+    transition:
+      color 0.18s ease,
+      background-color 0.18s ease,
+      border-color 0.18s ease;
+
     &:hover {
-      transform: scale(1.2);
+      color: $preto-carvão;
+      background-color: $laranja-vibrante;
+      border-color: $laranja-vibrante;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $laranja-claro;
+      outline-offset: 3px;
     }
   }
 }

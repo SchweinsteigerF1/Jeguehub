@@ -24,31 +24,26 @@ $laranja-claro: #ff8c24;
   .video-card {
     display: flex;
     flex-direction: column;
-    background: linear-gradient(135deg, #242424, #1d1d1d);
-    border: 1px solid rgba($laranja-vibrante, 0.35);
-    border-radius: 14px;
+    background: #202020;
+    border: 1px solid rgba($branco-gelo, 0.12);
+    border-radius: 6px;
     overflow: hidden;
     text-decoration: none;
     color: $branco-gelo;
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
     transition:
-      transform 0.3s ease,
-      border-color 0.3s ease,
-      box-shadow 0.3s ease;
+      border-color 0.18s ease,
+      background-color 0.18s ease;
 
     &:hover {
-      transform: translateY(-6px) scale(1.02);
       border-color: $laranja-vibrante;
-      box-shadow:
-        0 14px 30px rgba(0, 0, 0, 0.5),
-        0 0 22px rgba($laranja-vibrante, 0.25);
+      background-color: #242424;
     }
 
     img {
       width: 100%;
       aspect-ratio: 16 / 9;
       object-fit: cover;
-      border-bottom: 2px solid rgba($laranja-vibrante, 0.5);
+      border-bottom: 1px solid rgba($branco-gelo, 0.12);
     }
 
     .video-info {
@@ -68,8 +63,7 @@ $laranja-claro: #ff8c24;
 
       span {
         font-size: 0.85rem;
-        color: $laranja-claro;
-        font-weight: 600;
+        color: rgba($branco-gelo, 0.65);
       }
     }
   }

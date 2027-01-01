@@ -26,23 +26,18 @@ $laranja-claro: #ff8c24;
 }
 
 .stat-card {
-  background: $preto-carvão;
+  background: #202020;
   border: 1px solid rgba($branco-gelo, 0.12);
-  border-radius: 14px;
-  padding: 2rem 1.5rem;
+  border-radius: 6px;
+  padding: 1.75rem 1.5rem;
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
-  transition:
-    transform 0.25s ease,
-    border-color 0.25s ease,
-    box-shadow 0.25s ease;
+  transition: border-color 0.18s ease;
 
   &:hover {
-    transform: translateY(-5px);
     border-color: $laranja-vibrante;
-    box-shadow: 0 10px 25px rgba($laranja-vibrante, 0.18);
 
     .stat-icon {
       color: $laranja-claro;
@@ -54,7 +49,7 @@ $laranja-claro: #ff8c24;
     color: $laranja-vibrante;
     background: rgba($laranja-vibrante, 0.12);
     padding: 0.75rem;
-    border-radius: 12px;
+    border-radius: 6px;
     width: 52px;
     height: 52px;
     margin-bottom: 1rem;
@@ -85,9 +80,9 @@ $laranja-claro: #ff8c24;
   box-sizing: border-box;
   width: 100%;
   margin-top: 1.5rem;
-  background: $preto-carvão;
+  background: #202020;
   border: 1px solid rgba($branco-gelo, 0.12);
-  border-radius: 14px;
+  border-radius: 6px;
   padding: 1.5rem 2rem;
   transition: border-color 0.25s ease;
 
@@ -159,10 +154,10 @@ $laranja-claro: #ff8c24;
   gap: 0.5rem;
   font-size: 0.9rem;
   color: rgba($branco-gelo, 0.75);
-  background: $preto-carvão;
+  background: #202020;
   border: 1px solid rgba($branco-gelo, 0.12);
   padding: 0.5rem 1rem;
-  border-radius: 999px;
+  border-radius: 4px;
 
   .status-dot {
     width: 9px;
@@ -171,25 +166,11 @@ $laranja-claro: #ff8c24;
 
     &.online {
       background-color: #22c55e;
-      box-shadow: 0 0 8px rgba(34, 197, 94, 0.7);
-      animation: pulse-dot 2s infinite;
     }
 
     &.offline {
       background-color: $laranja-vibrante;
     }
-  }
-}
-
-@keyframes pulse-dot {
-  0%,
-  100% {
-    opacity: 1;
-    transform: scale(1);
-  }
-  50% {
-    opacity: 0.45;
-    transform: scale(0.85);
   }
 }
 

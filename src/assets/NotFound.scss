@@ -29,27 +29,19 @@ $laranja-claro: #ff8c24;
   &__logo {
     color: $laranja-vibrante;
     font-size: clamp(2rem, 5vw, 2.8rem);
-    font-weight: 900;
-    letter-spacing: 2px;
+    font-weight: 800;
+    letter-spacing: 1px;
     text-decoration: none;
-    text-shadow: 0 0 24px rgba($laranja-vibrante, 0.25);
-
-    transition:
-      color 0.3s ease,
-      text-shadow 0.3s ease,
-      transform 0.3s ease;
+    transition: color 0.18s ease;
 
     &:hover {
       color: $laranja-claro;
-      text-shadow: 0 0 32px rgba($laranja-vibrante, 0.45);
-      transform: scale(1.04);
     }
   }
 
   &__content {
     width: 100%;
     max-width: 700px;
-    animation: anomaly-appear 0.6s ease both;
   }
 
   &__code {
@@ -57,12 +49,12 @@ $laranja-claro: #ff8c24;
     margin: 0 0 20px;
     padding: 8px 16px;
     border: 1px solid rgba($laranja-vibrante, 0.4);
-    border-radius: 8px;
+    border-radius: 4px;
     background: rgba($laranja-vibrante, 0.08);
     color: $laranja-claro;
     font-size: 0.85rem;
-    font-weight: 800;
-    letter-spacing: 3px;
+    font-weight: 700;
+    letter-spacing: 1px;
   }
 
   &__title {
@@ -73,12 +65,11 @@ $laranja-claro: #ff8c24;
     color: $laranja-vibrante;
     font-family: inherit;
     font-size: clamp(2rem, 6vw, 4rem);
-    font-weight: 900;
-    line-height: 1.15;
+    font-weight: 800;
+    line-height: 1.1;
     letter-spacing: normal;
     text-align: center;
     overflow-wrap: break-word;
-    text-shadow: 0 0 28px rgba($laranja-vibrante, 0.25);
   }
 
   &__description {
@@ -87,7 +78,7 @@ $laranja-claro: #ff8c24;
     color: $branco-gelo;
     font-size: clamp(1rem, 2.5vw, 1.15rem);
     line-height: 1.7;
-    opacity: 0.85;
+    opacity: 0.9;
   }
 
   &__button {
@@ -96,8 +87,8 @@ $laranja-claro: #ff8c24;
     justify-content: center;
     gap: 12px;
     padding: 14px 24px;
-    border: 2px solid $laranja-vibrante;
-    border-radius: 12px;
+    border: 1px solid $laranja-vibrante;
+    border-radius: 4px;
     background: $preto-carvão;
     color: $branco-gelo;
     font-size: 1.05rem;
@@ -105,34 +96,18 @@ $laranja-claro: #ff8c24;
     text-decoration: none;
 
     transition:
-      transform 0.3s ease,
-      background-color 0.3s ease,
-      color 0.3s ease,
-      box-shadow 0.3s ease;
+      background-color 0.18s ease,
+      color 0.18s ease;
 
     &:hover {
-      transform: scale(1.06);
       background: $laranja-vibrante;
       color: $preto-carvão;
-      box-shadow: 0 0 24px rgba($laranja-vibrante, 0.3);
     }
 
     &:focus-visible {
       outline: 2px solid $laranja-claro;
       outline-offset: 5px;
     }
-  }
-}
-
-@keyframes anomaly-appear {
-  from {
-    opacity: 0;
-    transform: translateY(12px);
-  }
-
-  to {
-    opacity: 1;
-    transform: translateY(0);
   }
 }
 
@@ -166,10 +141,6 @@ $laranja-claro: #ff8c24;
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .not-found__content {
-    animation: none;
-  }
-
   .not-found__logo,
   .not-found__button {
     transition: none;
